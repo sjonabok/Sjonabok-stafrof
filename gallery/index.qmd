@@ -20,5 +20,5 @@ Browse the digitized chart pages and their glyphs. Open a font page to see its O
 
 ::: {.font-source-note}
 TXT matrices are plain 0/1 stitch grids and are the reusable motif files. TTF paths are verified against those grids. The TTF is vector geometry: its cell pattern is exact, while a word processor may rasterize or antialias it differently at different sizes. No EPS files are included.
-Individual TTF downloads appear only on their font pages. When a complete ZIP bundle is released, it will be available from [GitHub Releases](https://github.com/HiDefTextiles/Sjonabok-stafrof/releases).
+Individual TTF downloads appear only on their font pages. When a complete ZIP bundle is released, it will be available from [GitHub Releases](https://github.com/sjonabok/Sjonabok-stafrof/releases).
 :::
