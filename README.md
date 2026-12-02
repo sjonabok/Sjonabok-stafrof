@@ -4,9 +4,9 @@ Explore stitch-chart letters from *Sjónabók* as reusable TXT motifs and downlo
 
 ## Start here
 
-- [Browse the font gallery](https://hideftextiles.github.io/Sjonabok-stafrof/)
-- [Try the fonts and see how they are made](https://hideftextiles.github.io/Sjonabok-stafrof/font-test.html#how-the-fonts-are-made)
-- [GitHub Releases](https://github.com/HiDefTextiles/Sjonabok-stafrof/releases) — ZIP bundles will be listed here when released.
+- [Browse the font gallery](https://sjonabok.github.io/Sjonabok-stafrof/)
+- [Try the fonts and see how they are made](https://sjonabok.github.io/Sjonabok-stafrof/font-test.html#how-the-fonts-are-made)
+- [GitHub Releases](https://github.com/sjonabok/Sjonabok-stafrof/releases) — ZIP bundles will be listed here when released.
 
 Open a chart page to download its Org and Alt fonts. Org shows the glyphs transcribed from that chart. Alt may add an exact matching glyph from another chart in the same manuscript. Blue marks original chart glyphs; teal marks additions. A teal rosette marks a character that is still missing.
 
