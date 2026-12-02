@@ -70,8 +70,8 @@ lang: en
 website:
   title: "Sjónabókarstafróf"
   description: "Explore digitized letter charts, TXT stitch motifs, and source-inspired fonts from Sjónabók."
-  site-url: https://hideftextiles.github.io/Sjonabok-stafrof/
-  repo-url: https://github.com/HiDefTextiles/Sjonabok-stafrof
+  site-url: https://sjonabok.github.io/stafrof/
+  repo-url: https://github.com/sjonabok/stafrof
   repo-actions: [issue]
   favicon: img/hi/favicon.svg
   search: true
@@ -90,7 +90,7 @@ website:
         href: font-similarity.qmd
     tools:
       - icon: github
-        href: https://github.com/HiDefTextiles/Sjonabok-stafrof
+        href: https://github.com/sjonabok/stafrof
         aria-label: GitHub
   page-footer:
     left: |
@@ -101,7 +101,7 @@ website:
       - text: "Cookie settings"
         href: "#analytics-settings"
       - text: "Project README"
-        href: https://github.com/HiDefTextiles/Sjonabok-stafrof#readme
+        href: https://github.com/sjonabok/stafrof#readme
 
 format:
   html:
