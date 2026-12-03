@@ -119,7 +119,7 @@ format:
       # Google Analytics until the visitor accepts. See consent/consent.js.
       - text: |
           <meta name="ga-measurement-id" content="GTM-5XPW89B4" data-langs="en is"
-            data-privacy-href="/Sjonabok-stafrof/privacy.html">
+            data-privacy-href="/stafrof/privacy.html">
       - file: consent.html
     toc: true
     smooth-scroll: true
