@@ -24,6 +24,14 @@ quarto render gallery
 
 TXT grids are the editable source for the glyphs; generated fonts and web pages are build outputs. EPS files and manuscript scans are not included. For detailed font-generation notes, see [the font README](gallery/fonts/README.md).
 
+## Shared header and footer
+
+The HÍ theme (`gallery/styles/hi-site.scss` and friends), the cookie notice (`gallery/consent/`) and the Sites menu (`gallery/_sites.yml`) are shared with the Sjónabók gallery and the HiDef textíll site. Refresh them from the HiDef textíll repository with:
+
+```sh
+cd gallery && sh scripts/sync-chrome.sh
+```
+
 ## Reuse and license
 
 When reusing project fonts or TXT grids, credit **Sjónabókarstafróf**, link to this repository, and identify changes. Project licenses cover only material contributors have the right to license; they do not grant rights in the historical manuscript or third-party scans.

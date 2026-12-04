@@ -19,6 +19,8 @@ Browse the digitized chart pages and their glyphs. Open a font page to see its O
 <section id="font-catalog" class="font-catalog" aria-label="Sjónabók font chart catalog"></section>
 
 ::: {.font-source-note}
+Org preserves the chart glyphs; Alt additions are marked in teal. The TXT grids are the reusable motif source; see the [README](https://github.com/sjonabok/stafrof#readme) for scope, attribution and licence details.
+
 TXT matrices are plain 0/1 stitch grids and are the reusable motif files. TTF paths are verified against those grids. The TTF is vector geometry: its cell pattern is exact, while a word processor may rasterize or antialias it differently at different sizes. No EPS files are included.
 Individual TTF downloads appear only on their font pages. When a complete ZIP bundle is released, it will be available from [GitHub Releases](https://github.com/sjonabok/stafrof/releases).
 :::

@@ -1,0 +1,18 @@
+---
+title: "References"
+bibliography: references.bib
+nocite: |
+  @*
+---
+
+The letter charts come from *Íslensk sjónabók* (2009), which reproduces pattern books kept at
+Þjóðminjasafn Íslands (the National Museum of Iceland) and Nationalmuseet in Copenhagen. The
+manuscripts below are the ones with alphabet charts used for the fonts; each font page names its
+manuscript and page. How the fonts are made is explained on [Test the fonts](font-test.qmd).
+
+The list is written from the digitiser's
+[`gallery/map/manuscripts.csv`](https://github.com/sjonabok/digitiser/blob/main/gallery/map/manuscripts.csv),
+the same source as the [References](https://sjonabok.github.io/references.html) of the Sjónabók gallery.
+
+::: {#refs}
+:::

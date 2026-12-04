@@ -547,3 +547,11 @@ svg.font-chart-original-svg { display: block; width: 100%; max-width: 870px; hei
   .font-card-body { display: flex; flex-direction: column; }
   .font-notes { border-left: 0; border-top: 1px solid rgba($hi-blue, 0.18); padding: 0.35rem 0 0; }
 }
+
+// ── Navbar title ─────────────────────────────────────────────────────────────
+// The title is centred over the whole bar (hi-site.scss); with this site's long
+// menu it ran into the menu items on narrower screens. The HÍ logo and the menu
+// already say where you are, so it is shown only when there is room.
+@media (max-width: 1599.98px) {
+  .navbar .navbar-brand:not(.navbar-brand-logo) { display: none; }
+}
