@@ -7,6 +7,7 @@ project:
     - font-test.qmd
     - font-similarity.qmd
     - privacy.qmd
+    - references.qmd
     - font-pages/natmus453_702.qmd
     - font-pages/natmus453_704.qmd
     - font-pages/natmus453_708.qmd
@@ -67,14 +68,21 @@ project:
 
 lang: en
 
+# Sites menu and search box shared with the other HiDef sites. _sites.yml, the
+# HÍ theme (styles/) and consent/ are copied from the HiDef textíll site with
+# make sync-chrome (gallery/scripts/sync-chrome.sh).
+metadata-files:
+  - _sites.yml
+
+language:
+  search-text-placeholder: "Search"
+
 website:
   title: "Sjónabókarstafróf"
   description: "Explore digitized letter charts, TXT stitch motifs, and source-inspired fonts from Sjónabók."
   site-url: https://sjonabok.github.io/stafrof/
   repo-url: https://github.com/sjonabok/stafrof
-  repo-actions: [issue]
   favicon: img/hi/favicon.svg
-  search: true
   navbar:
     logo: img/hi/hi_named_logo-en.svg
     logo-alt: "University of Iceland"
@@ -88,20 +96,32 @@ website:
         href: font-test.qmd
       - text: "Similarity and coverage"
         href: font-similarity.qmd
-    tools:
-      - icon: github
-        href: https://github.com/sjonabok/stafrof
-        aria-label: GitHub
   page-footer:
+    # Same pattern as the Sjónabók gallery (see chrome/README.md in the HiDef
+    # textíll repo): one credit sentence left, the same links right.
     left: |
-      Org preserves chart glyphs; Alt additions are marked in teal. The TXT grids are the reusable motif source; see the README for scope, attribution, and license details.
+      Alphabets from historical pattern books and manuscripts, 16th to 19th century.
+      The originals are in the public domain. Fonts and charts by Helga
+      Ingimundardóttir, Háskóli Íslands ([HiDef Textiles](https://hideftextiles.github.io/)),
+      [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
     right:
+      - text: "References"
+        href: references.qmd
+      - text: "Report an issue"
+        href: https://github.com/sjonabok/stafrof/issues/new
       - text: "Privacy"
         href: privacy.qmd
       - text: "Cookie settings"
         href: "#analytics-settings"
-      - text: "Project README"
-        href: https://github.com/sjonabok/stafrof#readme
+      - icon: instagram
+        href: https://www.instagram.com/hideftextiles/
+        aria-label: Instagram
+      - icon: facebook
+        href: https://www.facebook.com/profile.php?id=61561112782546
+        aria-label: Facebook
+      - icon: github
+        href: https://github.com/sjonabok/stafrof
+        aria-label: GitHub
 
 format:
   html:
